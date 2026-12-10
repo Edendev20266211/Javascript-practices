@@ -1,0 +1,130 @@
+//My practices
+// Map and filter
+const marks = [35, 80, 45, 90, 60, 20];
+const passed = marks.filter((m) => m >= 50);
+console.log(passed);
+const mark = marks.map((m) => m * 5);
+console.log(mark);
+
+//reduce
+const sales = [2000, 3500, 1500, 4000, 1000];
+const total = sales.reduce((sum,price) =>{
+  return sum + price;
+},0)
+console.log(total);
+
+const expenses = [500, 1200, 300, 800, 2000];
+const total = expenses.reduce((sum,price) =>{
+  return sum + price;
+},0)
+console.log(total);
+
+//sort() is used to arrange items in an array in a particular order.
+// by number
+const prices = [500, 1200, 300, 2000, 800];
+
+prices.sort((a, b) => {
+  return a - b;
+});
+
+console.log(prices);
+
+//by names
+const names = ["Eric", "Aline", "Joy", "David"];
+
+names.sort();
+
+console.log(names);
+const products = [
+  { name: "Shoes", price: 25000 },
+  { name: "Bag", price: 15000 },
+  { name: "Dress", price: 30000 },
+  { name: "Watch", price: 10000 },
+  { name: "Perfume", price: 20000 }
+];
+
+products.sort((a, b) => b.price - a.price);
+
+console.log(products);
+
+//Chainning method
+//Method chaining means using multiple methods one after another on the same line of code.
+const prices = [500, 1500, 800, 3000, 2000];
+
+const result = prices
+  .filter(price => price >= 1000)
+  .map(price => price * 1.18);
+
+console.log(result);
+
+// Spread and destructuring (ES6)
+//Spread
+const products = ["Shoes", "Bags", "Dresses"];
+
+const newProducts = [...products, "Perfume", "Watches"];
+
+console.log(newProducts);
+//destructuring
+const products = ["Shoes", "Bags", "Watches"];
+
+const [first, second, third] = products;
+
+console.log(first);
+console.log(second);
+console.log(third); 
+
+const customer = ["Eden", "Kigali", 20];
+
+const [name, location, age] = customer;
+
+console.log(name);     // Eden
+console.log(location); // Kigali
+console.log(age);      // 20
+
+const products = ["Shoes"];
+
+const [first, second = "Bags"] = products;
+
+console.log(second);
+//you only want to separate the first product and collect all the remaining products together.
+const products = ["Shoes", "Bags", "Watches", "Dresses", "Perfumes"];
+
+const [first, ...others] = products;
+
+console.log(first);
+console.log(others);
+//spread and destructing
+const products = ["Shoes", "Bags", "Watches"];
+
+// Destructuring
+const [first, ...remaining] = products;
+
+// Spread
+const updatedProducts = [...remaining, "Perfume"];
+
+console.log(first);
+console.log(updatedProducts);
+
+const order = {
+  customer: "Eden",
+  product: "Dress",
+  price: 30000,
+  quantity: 2
+};
+
+const { customer, price, quantity } = order;
+
+const total = price * quantity;
+
+console.log(`${customer}'s total: ${total} RWF`);
+
+// Arrays inside arrays (2D)
+//What is a 2D Array?
+//A normal array stores a list of values.
+const products = [
+  { name: "Shoes", price: 25000 },
+  { name: "Bags", price: 15000 }
+];
+
+console.log(products[0].name); 
+console.log(products[0].price); 
