@@ -8,9 +8,9 @@ console.log(mark);
 
 //reduce
 const sales = [2000, 3500, 1500, 4000, 1000];
-const total = sales.reduce((sum,price) =>{
+//const total = sales.reduce((sum,price) =>{
   return sum + price;
-},0)
+//},0)
 console.log(total);
 
 const expenses = [500, 1200, 300, 800, 2000];
@@ -49,7 +49,7 @@ console.log(products);
 
 //Chainning method
 //Method chaining means using multiple methods one after another on the same line of code.
-const prices = [500, 1500, 800, 3000, 2000];
+//const prices = [500, 1500, 800, 3000, 2000];
 
 const result = prices
   .filter(price => price >= 1000)
@@ -59,13 +59,13 @@ console.log(result);
 
 // Spread and destructuring (ES6)
 //Spread
-const products = ["Shoes", "Bags", "Dresses"];
+//const products = ["Shoes", "Bags", "Dresses"];
 
 const newProducts = [...products, "Perfume", "Watches"];
 
 console.log(newProducts);
 //destructuring
-const products = ["Shoes", "Bags", "Watches"];
+//const products = ["Shoes", "Bags", "Watches"];
 
 const [first, second, third] = products;
 
@@ -81,23 +81,23 @@ console.log(name);     // Eden
 console.log(location); // Kigali
 console.log(age);      // 20
 
-const products = ["Shoes"];
+//const products = ["Shoes"];
 
-const [first, second = "Bags"] = products;
+//const [first, second = "Bags"] = products;
 
 console.log(second);
 //you only want to separate the first product and collect all the remaining products together.
-const products = ["Shoes", "Bags", "Watches", "Dresses", "Perfumes"];
+//const products = ["Shoes", "Bags", "Watches", "Dresses", "Perfumes"];
 
-const [first, ...others] = products;
+//const [first, ...others] = products;
 
 console.log(first);
 console.log(others);
 //spread and destructing
-const products = ["Shoes", "Bags", "Watches"];
+//const products = ["Shoes", "Bags", "Watches"];
 
 // Destructuring
-const [first, ...remaining] = products;
+//const [first, ...remaining] = products;
 
 // Spread
 const updatedProducts = [...remaining, "Perfume"];
@@ -112,19 +112,18 @@ const order = {
   quantity: 2
 };
 
-const { customer, price, quantity } = order;
+//const { customer, price, quantity } = order;
 
-const total = price * quantity;
+//const total = price * quantity;
 
 console.log(`${customer}'s total: ${total} RWF`);
 
 // Arrays inside arrays (2D)
 //What is a 2D Array?
 //A normal array stores a list of values.
-const products = [
-  { name: "Shoes", price: 25000 },
-  { name: "Bags", price: 15000 }
-];
-
+//const products = [
+  //{ name: "Shoes", price: 25000 },
+ // { name: "Bags", price: 15000 }
+//];
 console.log(products[0].name); 
 console.log(products[0].price); 
